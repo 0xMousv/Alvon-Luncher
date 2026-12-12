@@ -1,0 +1,3 @@
+pygame-ce>=2.5.0
+# optional: more reliable detection of launcher-style games (Steam, bootstrap exes)
+psutil>=5.9

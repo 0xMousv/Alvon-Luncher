@@ -1,0 +1,27 @@
+{
+  "fullscreen": true,
+  "window_width": 1920,
+  "window_height": 1017,
+  "low_performance": false,
+  "animations": "full",
+  "fps_limit": 60,
+  "sort": "recent",
+  "confirm_button": "south",
+  "deadzone": 0.45,
+  "vibration": true,
+  "bindings": {},
+  "device_maps": {},
+  "calibration": {},
+  "scan_folders": [],
+  "pin": {
+    "salt": "c3e311ff05607c2734096fe92a092ec8",
+    "iterations": 50000,
+    "hash": "2cfe6125f8f22dab85a5c0faa971d1c4069da475d968738d3131dae752324b75"
+  },
+  "pin_is_default": true,
+  "pin_failures": 0,
+  "pin_lock_until": 0,
+  "steamgriddb_key": "81732a52f5a22933c54c40d04ebf6bd5",
+  "auto_artwork": true,
+  "first_run_done": true
+}

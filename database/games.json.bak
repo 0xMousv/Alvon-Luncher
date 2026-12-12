@@ -1,0 +1,22 @@
+[
+  {
+    "id": "68f8c566c8",
+    "name": "GTAIV",
+    "path": "C:\\Users\\0xmousv\\Grand Theft Auto IV\\GTAIV.exe",
+    "args": "",
+    "cwd": "",
+    "cover": "",
+    "platform": "PC",
+    "kind": "exe",
+    "install_dir": "C:\\Users\\0xmousv\\Grand Theft Auto IV",
+    "favorite": false,
+    "added": 1796835604.3127701,
+    "last_played": 0.0,
+    "play_time": 0.0,
+    "play_count": 0,
+    "meta": {
+      "art_index": 0,
+      "art_tried": 1796835619.062892
+    }
+  }
+]
